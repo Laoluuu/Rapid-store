@@ -739,6 +739,7 @@ main {
 
 .community-card {
     border-color: rgba(16, 185, 129, 0.3);
+    scroll-margin-top: 110px;
 }
 
 .free-amount {
@@ -1426,6 +1427,9 @@ footer {
     section {
         scroll-margin-top: 118px;
     }
+    .community-card {
+        scroll-margin-top: 118px;
+    }
     main {
         padding: 15px 14px 60px 14px;
         gap: 50px;
@@ -1534,4 +1538,8 @@ footer {
         font-size: 0.72rem;
         letter-spacing: 0.5px;
     }
+}
+
+.dlc-grid .dlc-card.highlighted-card:nth-child(2) {
+    box-shadow: 0 12px 32px rgba(207, 162, 78, 0.16);
 }
