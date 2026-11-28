@@ -27,12 +27,15 @@
 
     <header id="main-header">
         <div class="logo">
-            <img src="header-logo.png" alt="Ojobaro Inc. Logo" class="header-logo-img">
+            <a href="#about" aria-label="About Ojobaro Inc." style="display: inline-block; line-height: 0;">
+                <img src="header-logo.png" alt="Ojobaro Inc. Logo" class="header-logo-img">
+            </a>
         </div>
         <nav>
             <a href="#core">HOME</a>
             <a href="#showcase">CAPABILITIES</a>
             <a href="#pricing">EDITIONS</a>
+            <a href="#business-licensing">BUSINESS</a>
             <a href="#about">ABOUT</a>
         </nav>
     </header>
@@ -54,8 +57,40 @@
                 
                 <div class="product-details">
                     <p class="hero-hook">Bring instant order to your day.</p>
-                    <p class="hero-copy">Automatically organize chaotic days, eliminate overdue tasks, break down high-stress decisions, and run instant calculations.</p>
+                    <p class="hero-copy">Automatically organize chaotic days and eliminate overdue tasks.</p>
                     <p class="hero-features">Stop missing deadlines and wasting hours sorting messy to-do lists. Get the full R.A.P.I.D.(i) desktop assistant plus automated PA cleanup at a bundled discount.</p>
+                </div>
+
+                <!-- HERO CAPABILITY REEL -->
+                <div class="hero-reel-container">
+                    <div class="hero-reel-topbar">
+                        <div class="hero-reel-pills" id="hero-reel-pills">
+                            <button type="button" class="hero-reel-pill active" onclick="selectHeroSlide(0, true)">Fast Offline A.I.</button>
+                            <button type="button" class="hero-reel-pill" onclick="selectHeroSlide(1, true)">Auto-Scheduling</button>
+                            <button type="button" class="hero-reel-pill" onclick="selectHeroSlide(2, true)">Task Cleaner</button>
+                            <button type="button" class="hero-reel-pill" onclick="selectHeroSlide(3, true)">Daily Check-In</button>
+                            <button type="button" class="hero-reel-pill" onclick="selectHeroSlide(4, true)">Stress Planner</button>
+                        </div>
+                    </div>
+
+                    <div class="hero-reel-stage" onclick="openHeroSlideFullscreen()" title="Click to view larger">
+                        <video id="hero-reel-video" autoplay loop muted playsinline poster="Screenshot (687).png" class="hero-reel-media">
+                            <source id="hero-reel-video-src" src="video_1.mp4" type="video/mp4">
+                        </video>
+                        <img id="hero-reel-img" src="" alt="R.A.P.I.D.(i) Capability Preview" class="hero-reel-media" style="display: none;">
+
+                        <div class="hero-reel-overlay-bar">
+                            <div class="hero-reel-text">
+                                <strong id="hero-reel-title">Fast Offline A.I. Responses</strong>
+                                <span id="hero-reel-desc">Get answers right away on your PC without waiting on the internet.</span>
+                            </div>
+                            <span class="hero-reel-expand-tag">EXPAND &#x26F6;</span>
+                        </div>
+
+                        <div class="hero-reel-progress-track">
+                            <div id="hero-reel-progress-fill" class="hero-reel-progress-fill"></div>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- VALUE ANCHOR PROMO CONTAINER -->
@@ -75,6 +110,15 @@
                         <span class="btn-text">GET THE 26' PA BUNDLE — $19.99</span>
                         <div class="btn-slide"></div>
                     </a>
+
+                    <div class="how-it-works-strip" style="margin-top: 14px; padding: 12px 14px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 4px; text-align: left;">
+                        <div style="font-family: 'Orbitron', sans-serif; font-size: 0.65rem; font-weight: 700; letter-spacing: 1.4px; color: #cfa24e; margin-bottom: 8px;">HOW IT WORKS AFTER YOU BUY</div>
+                        <ol style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 0.78rem; color: #ccc; line-height: 1.45;">
+                            <li><strong>Download</strong> your package from your email receipt.</li>
+                            <li><strong>Run</strong> locally on Windows 10/11 (64-bit)—no monthly subscription, no cloud login, and zero tracking.</li>
+                            <li><strong>Load DLC</strong> to activate the included Personal Assistant &amp; Task Cleaner right inside Summer 26' Edition.</li>
+                        </ol>
+                    </div>
 
                     <div class="cta-proof-strip">
                         <span>✔ Chosen by Windows power users wanting full PA automation</span>
@@ -177,13 +221,75 @@
             </div>
         </section>
 
+        <!-- QUICK PROOF & OBJECTION BRIDGE -->
+        <div class="glass-panel" style="max-width: 100%; padding: 24px 28px; text-align: left;">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
+                <div style="max-width: 720px;">
+                    <div class="badge-flagship" style="margin-bottom: 8px;">BEFORE VS. AFTER ON WINDOWS</div>
+                    <p style="font-size: 0.92rem; color: #eee; line-height: 1.6; margin-bottom: 6px;">
+                        <strong>Before:</strong> Browser tabs, overdue tasks piling up, and manual rescheduling when plans shift.
+                    </p>
+                    <p style="font-size: 0.92rem; color: #cfa24e; line-height: 1.6; margin-bottom: 8px;">
+                        <strong>After:</strong> Fast offline responses, one-click overdue cleanup, and open calendar slots filled automatically—with zero monthly fees.
+                    </p>
+                    <p style="font-size: 0.82rem; color: #aaa; line-height: 1.5;">
+                        Want zero-cost proof first? Try the free <strong>Summer 25' Community Edition</strong> below, or grab the <strong>Summer 26' PA Bundle ($19.99)</strong> for the full sub-50ms engine + PA &amp; Task Cleaner DLC together.
+                    </p>
+                </div>
+                <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                    <a href="https://payhip.com/b/NLfI4" class="purchase-btn" data-paypal="PAYPAL_LINK_BUNDLE" style="width: auto; padding: 12px 18px; font-size: 0.75rem;">
+                        <span class="btn-text">GET THE 26' PA BUNDLE — $19.99</span>
+                        <div class="btn-slide"></div>
+                    </a>
+                    <a href="#pricing" class="secondary-btn" style="display: inline-block; width: auto; padding: 12px 18px; font-size: 0.75rem; font-family: 'Orbitron', sans-serif; font-weight: 700; letter-spacing: 1.5px; text-decoration: none;">
+                        COMPARE EDITIONS
+                    </a>
+                </div>
+            </div>
+        </div>
+
         <!-- PRICING MATRIX GRID -->
         <section id="pricing" class="dlc-section">
             <h3 class="section-header">EDITIONS &amp; EXPANSIONS</h3>
             
             <div class="dlc-grid">
+
+                <!-- 1. VIP CONCIERGE SETUP + SUMMER 26' PA BUNDLE -->
+                <div class="dlc-card highlighted-card">
+                    <div class="card-top">
+                        <div class="tier-tag">VIP DONE-FOR-YOU &bull; CONCIERGE</div>
+                        <h4>26' PA BUNDLE + CONCIERGE SETUP</h4>
+                        <div class="ps-platform-badges">
+                            <span class="ps-badge">WINDOWS</span>
+                            <span class="ps-badge">BUNDLE + CUSTOM CONFIG</span>
+                        </div>
+                        <p class="card-desc">Skip manual setup and open R.A.P.I.D.(i) with your weekly schedule, recurring deadlines, and priority reminders already loaded for you.</p>
+                        
+                        <div class="ps-includes-box">
+                            <div class="ps-includes-title">INCLUDED IN THIS VIP PACKAGE:</div>
+                            <ul class="ps-feature-list">
+                                <li><strong>Complete Summer 26' PA Bundle:</strong> Full Sub-50ms offline A.I. engine + Personal Assistant &amp; Task Cleaner DLC ($19.99 value).</li>
+                                <li><strong>Custom Pre-Loaded Workspace:</strong> Send us your weekly routine, tasks, and key reminders after checkout—our team builds your personalized SQLite database within 24 hours.</li>
+                                <li><strong>1-Click Auto-Installer Script:</strong> Includes a simple double-click installer file that loads your custom schedule straight into R.A.P.I.D.(i) with zero folder hunting.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card-bottom">
+                        <div class="card-price">
+                            <span class="amount">$39.99</span>
+                            <span class="currency-converted sub-price" data-usd="39.99"></span>
+                        </div>
+                        <a href="https://payhip.com/b/lVaFy" class="purchase-btn card-btn" data-paypal="PAYPAL_LINK_CONCIERGE">
+                            <span class="btn-text">GET CONCIERGE BUNDLE ($39.99)</span>
+                            <div class="btn-slide"></div>
+                        </a>
+                        <div class="card-proof-note">&#10004; Custom schedule delivered within 24 hrs &bull; 1-click setup</div>
+                        <p class="ps-card-legal">One-time purchase. Includes immediate Summer 26' PA Bundle download plus personalized 1-click workspace configuration via email.</p>
+                    </div>
+                </div>
                 
-                <!-- 1. SUMMER 26' PA BUNDLE -->
+                <!-- 2. SUMMER 26' PA BUNDLE -->
                 <div class="dlc-card highlighted-card">
                     <div class="card-top">
                         <div class="tier-tag">BEST VALUE &bull; BUNDLE</div>
@@ -218,7 +324,7 @@
                     </div>
                 </div>
 
-                <!-- 2. SUMMER 26' EDITION STANDALONE -->
+                <!-- 3. SUMMER 26' EDITION STANDALONE -->
                 <div class="dlc-card">
                     <div class="card-top">
                         <div class="tier-tag standard-tag">STANDARD EDITION</div>
@@ -253,7 +359,7 @@
                     </div>
                 </div>
 
-                <!-- 3. PA & TASK CLEANER DLC STANDALONE -->
+                <!-- 4. PA & TASK CLEANER DLC STANDALONE -->
                 <div class="dlc-card">
                     <div class="card-top">
                         <div class="tier-tag dlc-tag">ADD-ON MODULE</div>
@@ -288,7 +394,7 @@
                     </div>
                 </div>
 
-                <!-- 4. SUMMER 25' LEGACY COMMUNITY MODEL -->
+                <!-- 5. SUMMER 25' LEGACY COMMUNITY MODEL -->
                 <div class="dlc-card legacy-card community-card">
                     <div class="card-top">
                         <div class="tier-tag legacy-tag community-tag">COMMUNITY EDITION</div>
@@ -326,6 +432,89 @@
                     </div>
                 </div>
 
+            </div>
+
+            <!-- BUSINESS & VOLUME LICENSING SECTION (5 TO 40+ SEATS) -->
+            <div id="business-licensing" class="team-licensing-panel" style="scroll-margin-top: 110px;">
+                <div class="team-panel-header">
+                    <div>
+                        <div class="badge-flagship" style="margin-bottom: 10px;">BUSINESS &amp; VOLUME LICENSING</div>
+                        <h4>BUSINESS WORKSTATION LICENSING (5 TO 40+ WINDOWS PCS)</h4>
+                        <p class="team-subtitle">Deploy our flagship <strong>Summer 26' PA Bundle</strong> across your business, firm, or department with volume savings, one-time perpetual licensing, and 100% air-gapped data privacy—no sensitive company data ever leaves your local machines. For 40+ seat orders, we can also arrange direct in-person rollout help and a live walkthrough.</p>
+                    </div>
+                    <div class="team-tier-pills">
+                        <button type="button" class="team-preset-btn active" data-seats="5" onclick="setTeamSeats(5)">5 SEATS (15% OFF)</button>
+                        <button type="button" class="team-preset-btn" data-seats="15" onclick="setTeamSeats(15)">15 SEATS (20% OFF)</button>
+                        <button type="button" class="team-preset-btn" data-seats="40" onclick="setTeamSeats(40)">40+ SEATS (30% OFF)</button>
+                    </div>
+                </div>
+
+                <div class="team-calculator-grid">
+                    <!-- LEFT: SLIDER & INCLUDED PERKS -->
+                    <div class="team-slider-col">
+                        <div class="team-slider-readout">
+                            <div>
+                                <span class="team-label">WORKSTATION HEADCOUNT</span>
+                                <div class="team-seat-count"><span id="team-seats-display">5</span> <small>Windows Seats</small></div>
+                            </div>
+                            <div style="text-align: right;">
+                                <span class="team-label">TIER UNLOCKED</span>
+                                <div id="team-tier-name" class="team-tier-badge">SMALL BUSINESS &bull; 15% OFF</div>
+                            </div>
+                        </div>
+
+                        <input type="range" id="team-seat-slider" class="team-range-slider" min="5" max="40" step="1" value="5" oninput="updateTeamCalculator(this.value)">
+                        
+                        <div class="team-slider-ticks">
+                            <span>5 Seats (15% Off)</span>
+                            <span>15 Seats (20% Off)</span>
+                            <span>40+ Seats (30% Off)</span>
+                        </div>
+
+                        <div class="ps-includes-box" style="margin-top: 20px; margin-bottom: 0;">
+                            <div class="ps-includes-title">EVERY BUSINESS SEAT INCLUDES:</div>
+                            <ul class="ps-feature-list">
+                                <li><strong>Full Summer 26' PA Bundle:</strong> Sub-50ms offline engine + Personal Assistant &amp; Task Cleaner DLC on every licensed PC.</li>
+                                <li><strong>Zero Cloud Data Exposure:</strong> Local SQLite execution with 0 cookies and 0 telemetry—compliant with strict company privacy rules.</li>
+                                <li><strong>Commercial Multi-Seat Certificate:</strong> Perpetual one-time company license with zero recurring per-seat monthly fees.</li>
+                                <li><strong>In-Person Rollout for 40+ Seats:</strong> Direct hands-on setup and live walkthrough for 40+ seat deployments.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT: LIVE PRICING & CHECKOUT / INVOICE ACTIONS -->
+                    <div class="team-checkout-col">
+                        <div class="team-price-breakdown">
+                            <div class="team-breakdown-row">
+                                <span>Standard Retail ($19.99 &times; <span id="team-seats-math">5</span>)</span>
+                                <span id="team-retail-total" class="price-strike" style="font-size: 0.95rem;">$99.95</span>
+                            </div>
+                            <div class="team-breakdown-row">
+                                <span>Volume Discount (<span id="team-discount-pct">15%</span>)</span>
+                                <span id="team-savings-amount" style="color: #10B981; font-weight: 700;">-$14.96</span>
+                            </div>
+                            <div class="team-breakdown-row">
+                                <span>Effective Rate Per Seat</span>
+                                <span id="team-per-seat" style="color: #fff; font-weight: 600;">$16.99 / seat</span>
+                            </div>
+                        </div>
+
+                        <div class="team-total-box">
+                            <span class="team-label">TOTAL ONE-TIME PURCHASE</span>
+                            <div class="team-total-amount" id="team-final-total">$84.99</div>
+                            <div class="sub-price currency-converted" id="team-local-converted" data-usd="84.99" style="margin-bottom: 0;"></div>
+                        </div>
+
+                        <a href="https://payhip.com/b/0gb4n" id="team-primary-btn" class="purchase-btn flagship-btn" data-paypal="PAYPAL_LINK_TEAM_5">
+                            <span class="btn-text" id="team-primary-btn-text">LICENSE 5 SEATS NOW — $84.99</span>
+                            <div class="btn-slide"></div>
+                        </a>
+
+                        <button type="button" id="team-invoice-btn" class="team-invoice-secondary-btn" onclick="requestTeamInvoice()">
+                            REQUEST FORMAL INVOICE / PO OR 40+ SEATS &rarr;
+                        </button>
+                    </div>
+                </div>
             </div>
 
             <!-- PLAYSTATION-STYLE STORE PRODUCT & LEGAL SPECIFICATIONS PANEL -->
@@ -389,7 +578,7 @@
                         <input type="hidden" name="_subject" value="R.A.P.I.D.(i) Storefront Inquiry">
                         <input type="hidden" name="_captcha" value="false">
 
-                        <textarea name="subject_title" rows="1" placeholder="Subject / Topic (e.g., Installation, Bundle Inquiry)" required class="support-input support-single-line"></textarea>
+                        <textarea id="support-subject" name="subject_title" rows="1" placeholder="Subject / Topic (e.g., Installation, Bundle Inquiry)" required class="support-input support-single-line"></textarea>
 
                         <textarea id="support-email" name="email" rows="1" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="Your return email address (so we can reply)" required class="support-input support-single-line"></textarea>
 
@@ -469,11 +658,123 @@
     <script>
         // --- PAYHIP STORE LINKS CONFIGURATION ---
         const PAYPAL_LINKS = {
+            PAYPAL_LINK_CONCIERGE: "https://payhip.com/b/lVaFy", // Replace with your $39.99 VIP Concierge Bundle Payhip URL
             PAYPAL_LINK_BUNDLE: "https://payhip.com/b/NLfI4", 
             PAYPAL_LINK_26: "https://payhip.com/b/zrYaV",     
             PAYPAL_LINK_PA: "https://payhip.com/b/lgx7V",
-            PAYPAL_LINK_25: "https://payhip.com/b/YOwqh"
+            PAYPAL_LINK_25: "https://payhip.com/b/YOwqh",
+            PAYPAL_LINK_TEAM_5: "https://payhip.com/b/0gb4n",
+            PAYPAL_LINK_TEAM_15: "https://payhip.com/b/Q6uM9",
+            PAYPAL_LINK_TEAM_40: "https://payhip.com/b/SqNtG"
         };
+
+        // --- HERO CAPABILITY REEL ---
+        const heroReelSlides = [
+            {
+                showcaseKey: "instant_inference",
+                type: "video",
+                src: "video_1.mp4",
+                title: "Fast Offline A.I. Responses",
+                desc: "Get answers right away on your PC without waiting on the internet.",
+                duration: 8500
+            },
+            {
+                showcaseKey: "scheduling",
+                type: "image",
+                src: "Screenshot (687).png",
+                title: "Automatic Day Scheduling",
+                desc: "Checks your calendar and fits tasks into open spots on your day.",
+                duration: 5000
+            },
+            {
+                showcaseKey: "cleaner",
+                type: "image",
+                src: "Screenshot (667).png",
+                title: "Overdue Task Cleaner (DLC)",
+                desc: "Finds old, past-due tasks and clears or archives them in one click.",
+                duration: 5000
+            },
+            {
+                showcaseKey: "checkin",
+                type: "image",
+                src: "Screenshot (666).png",
+                title: "Daily Assistant Check-In (DLC)",
+                desc: "Reviews your day and reminds you about tasks you might have missed.",
+                duration: 5000
+            },
+            {
+                showcaseKey: "eisenhower",
+                type: "image",
+                src: "Screenshot (690).png",
+                title: "Overwhelmed? Sort What Matters First",
+                desc: "Splits busy workloads into what to do now, schedule, pass off, or drop.",
+                duration: 5000
+            }
+        ];
+
+        let heroReelIndex = 0;
+        let heroReelTimer = null;
+
+        function selectHeroSlide(idx, userInitiated) {
+            heroReelIndex = idx;
+            const slide = heroReelSlides[idx];
+            if (!slide) return;
+
+            const video = document.getElementById('hero-reel-video');
+            const videoSrc = document.getElementById('hero-reel-video-src');
+            const img = document.getElementById('hero-reel-img');
+            const titleEl = document.getElementById('hero-reel-title');
+            const descEl = document.getElementById('hero-reel-desc');
+            const fill = document.getElementById('hero-reel-progress-fill');
+
+            if (titleEl) titleEl.textContent = slide.title;
+            if (descEl) descEl.textContent = slide.desc;
+
+            if (slide.type === 'video') {
+                img.style.display = 'none';
+                videoSrc.src = slide.src;
+                video.load();
+                video.style.display = 'block';
+                video.play().catch(() => {});
+            } else {
+                video.pause();
+                video.style.display = 'none';
+                img.src = slide.src;
+                img.style.display = 'block';
+            }
+
+            document.querySelectorAll('.hero-reel-pill').forEach((pill, pIdx) => {
+                pill.classList.toggle('active', pIdx === idx);
+            });
+
+            if (fill) {
+                fill.style.transition = 'none';
+                fill.style.width = '0%';
+                void fill.offsetWidth;
+                if (!userInitiated) {
+                    fill.style.transition = `width ${slide.duration}ms linear`;
+                    fill.style.width = '100%';
+                } else {
+                    fill.style.width = '100%';
+                }
+            }
+
+            clearTimeout(heroReelTimer);
+            if (!userInitiated) {
+                heroReelTimer = setTimeout(() => {
+                    const nextIdx = (heroReelIndex + 1) % heroReelSlides.length;
+                    selectHeroSlide(nextIdx, false);
+                }, slide.duration);
+            }
+        }
+
+        function openHeroSlideFullscreen() {
+            const slide = heroReelSlides[heroReelIndex];
+            if (slide && slide.showcaseKey) {
+                selectPreview(slide.showcaseKey);
+                openFullscreenModal();
+            }
+        }
 
         // --- CORE & PA DLC SHOWCASE MATRIX ---
         const showcaseKeys = ['instant_inference', 'cleaner', 'checkin', 'emergency', 'dlc_verify', 'eisenhower', 'scheduling', 'reminders', 'logic', 'light', 'dark'];
@@ -628,7 +929,9 @@
 
         // Initialize preview on page load
         document.addEventListener('DOMContentLoaded', () => {
+            selectHeroSlide(0, false);
             selectPreview(showcaseKeys[0]);
+            updateTeamCalculator(5);
         });
 
         // --- KEYBOARD CONTROLS FOR MODAL (ARROWS + A/D FOR GAMERS) ---
@@ -650,6 +953,12 @@
         
         purchaseButtons.forEach(btn => {
             btn.addEventListener('click', (e) => {
+                if (btn.getAttribute('data-custom-quote') === 'true') {
+                    e.preventDefault();
+                    requestTeamInvoice();
+                    return;
+                }
+
                 e.preventDefault(); 
                 
                 const targetPaypalKey = btn.getAttribute('data-paypal');
@@ -835,17 +1144,139 @@
 
         const targetCurrency = rates[region] || rates['US'];
 
+        function formatConvertedPrice(usdAmount) {
+            if (!usdAmount) return '';
+            if (targetCurrency.code === 'USD') {
+                return `(Standard USD pricing)`;
+            }
+            const converted = (usdAmount * targetCurrency.rate).toFixed(2);
+            return `(approx. ${targetCurrency.symbol}${converted})`;
+        }
+
         document.querySelectorAll('.currency-converted').forEach(el => {
             const usd = parseFloat(el.getAttribute('data-usd'));
             if (usd) {
-                if (targetCurrency.code === 'USD') {
-                    el.textContent = `(Standard USD pricing)`;
-                } else {
-                    const converted = (usd * targetCurrency.rate).toFixed(2);
-                    el.textContent = `(approx. ${targetCurrency.symbol}${converted})`;
-                }
+                el.textContent = formatConvertedPrice(usd);
             }
         });
+
+        // --- BUSINESS & VOLUME LICENSING CALCULATOR (5 TO 40+ SEATS) ---
+        let currentTeamQuote = {
+            seats: 5,
+            discountPct: 15,
+            finalTotal: "84.99"
+        };
+
+        function setTeamSeats(seats) {
+            const slider = document.getElementById('team-seat-slider');
+            if (slider) {
+                slider.value = seats;
+            }
+            updateTeamCalculator(seats);
+        }
+
+        function updateTeamCalculator(rawSeats) {
+            const seats = parseInt(rawSeats, 10) || 5;
+            const basePrice = 19.99;
+            const isFortyPlus = seats === 40;
+
+            let discountPct = 15;
+            let tierName = "SMALL BUSINESS • 15% OFF";
+
+            if (seats >= 30) {
+                discountPct = 30;
+                tierName = "CORPORATE DIVISION • 30% OFF";
+            } else if (seats >= 15) {
+                discountPct = 20;
+                tierName = "DEPARTMENT • 20% OFF";
+            }
+
+            // Exact anchor prices for standard 5, 15, and 40 seat tiers
+            let finalTotalNum;
+            if (seats === 5) {
+                finalTotalNum = 84.99;
+            } else if (seats === 15) {
+                finalTotalNum = 239.99;
+            } else if (seats === 40) {
+                finalTotalNum = 559.99;
+            } else {
+                const discountedUnit = +(basePrice * (1 - discountPct / 100)).toFixed(2);
+                finalTotalNum = +(discountedUnit * seats).toFixed(2);
+            }
+
+            const retailTotalNum = +(basePrice * seats).toFixed(2);
+            const savingsNum = +(retailTotalNum - finalTotalNum).toFixed(2);
+            const perSeatNum = +(finalTotalNum / seats).toFixed(2);
+
+            currentTeamQuote = {
+                seats: seats,
+                discountPct: discountPct,
+                finalTotal: finalTotalNum.toFixed(2)
+            };
+
+            document.getElementById('team-seats-display').textContent = isFortyPlus ? '40+' : seats;
+            document.getElementById('team-seats-math').textContent = seats;
+            document.getElementById('team-tier-name').textContent = tierName;
+            document.getElementById('team-retail-total').textContent = `$${retailTotalNum.toFixed(2)}`;
+            document.getElementById('team-discount-pct').textContent = `${discountPct}%`;
+            document.getElementById('team-savings-amount').textContent = `-$${savingsNum.toFixed(2)}`;
+            document.getElementById('team-per-seat').textContent = `$${perSeatNum.toFixed(2)} / seat`;
+            document.getElementById('team-final-total').textContent = `$${finalTotalNum.toFixed(2)}`;
+
+            const localEl = document.getElementById('team-local-converted');
+            if (localEl) {
+                localEl.setAttribute('data-usd', finalTotalNum.toFixed(2));
+                localEl.textContent = formatConvertedPrice(finalTotalNum);
+            }
+
+            // Highlight matching preset pill
+            document.querySelectorAll('.team-preset-btn').forEach(btn => {
+                const presetSeats = parseInt(btn.getAttribute('data-seats'), 10);
+                btn.classList.toggle('active', presetSeats === seats);
+            });
+
+            // Smart CTA routing: Payhip direct checkout for 5/15/40 packs, instant invoice quote for custom sizes
+            const primaryBtn = document.getElementById('team-primary-btn');
+            const primaryBtnText = document.getElementById('team-primary-btn-text');
+
+            if (seats === 5 || seats === 15 || seats === 40) {
+                const key = `PAYPAL_LINK_TEAM_${seats}`;
+                primaryBtn.setAttribute('data-paypal', key);
+                primaryBtn.setAttribute('href', PAYPAL_LINKS[key] || '#business-licensing');
+                primaryBtn.removeAttribute('data-custom-quote');
+                primaryBtnText.textContent = `LICENSE ${seats} SEATS NOW — $${finalTotalNum.toFixed(2)}`;
+            } else {
+                primaryBtn.removeAttribute('data-paypal');
+                primaryBtn.setAttribute('href', '#about');
+                primaryBtn.setAttribute('data-custom-quote', 'true');
+                primaryBtnText.textContent = `REQUEST ${seats}-SEAT QUOTE — $${finalTotalNum.toFixed(2)}`;
+            }
+        }
+
+        function requestTeamInvoice() {
+            const aboutSection = document.getElementById('about');
+            const subjectField = document.getElementById('support-subject');
+            const messageField = document.getElementById('support-message');
+            const emailField = document.getElementById('support-email');
+            const isFortyPlus = currentTeamQuote.seats === 40;
+            const seatText = isFortyPlus ? '40+ seats' : `${currentTeamQuote.seats}-seat`;
+            const subjectSeatText = isFortyPlus ? '40+ Seats' : `${currentTeamQuote.seats} Seats`;
+
+            if (subjectField) {
+                subjectField.value = `Business Licensing Request: ${subjectSeatText} — $${currentTeamQuote.finalTotal} (${currentTeamQuote.discountPct}% Off)`;
+            }
+            if (messageField) {
+                messageField.value = isFortyPlus
+                    ? `Hello Ojobaro Inc., we would like 40+ seats of the Summer 26' PA Bundle commercial license (starting at $${currentTeamQuote.finalTotal} USD for 40 seats at ${currentTeamQuote.discountPct}% off), including in-person setup and live demo assistance. Please send our business quote / invoice details.`
+                    : `Hello Ojobaro Inc., we would like to arrange a ${seatText} Summer 26' PA Bundle business license ($${currentTeamQuote.finalTotal} USD total). Please send our multi-seat invoice / deployment details.`;
+            }
+            if (aboutSection) {
+                aboutSection.scrollIntoView({ behavior: 'smooth' });
+            }
+            setTimeout(() => {
+                if (emailField) emailField.focus();
+            }, 600);
+        }
     </script>
 </body>
 </html>
