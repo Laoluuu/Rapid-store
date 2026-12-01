@@ -940,6 +940,20 @@
             updateTeamCalculator(5);
         });
 
+        // Reset the 5, 15, and 40 seats checkout button if user navigates back from Payhip (bfcache)
+        window.addEventListener('pageshow', () => {
+            const teamBtn = document.getElementById('team-primary-btn');
+            const slider = document.getElementById('team-seat-slider');
+            if (teamBtn) {
+                teamBtn.style.pointerEvents = '';
+                teamBtn.style.background = '';
+                teamBtn.style.color = '';
+            }
+            if (slider) {
+                updateTeamCalculator(slider.value);
+            }
+        });
+
         // --- KEYBOARD CONTROLS FOR MODAL (ARROWS + A/D FOR GAMERS) ---
         document.addEventListener('keydown', (e) => {
             const modal = document.getElementById('image-modal');
