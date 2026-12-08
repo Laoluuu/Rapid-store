@@ -289,12 +289,12 @@ main {
     display: block;
     margin: 0 auto;
     background: #050608;
-    animation: heroMediaFade 0.35s ease;
+    opacity: 1;
+    transition: opacity 0.32s ease;
 }
 
-@keyframes heroMediaFade {
-    from { opacity: 0.35; }
-    to { opacity: 1; }
+.hero-reel-media.is-fading {
+    opacity: 0;
 }
 
 .hero-reel-overlay-bar {
@@ -358,6 +358,44 @@ main {
     height: 100%;
     width: 0%;
     background: linear-gradient(90deg, #a67c2e, #f0c975);
+}
+
+/* --- PRECISION SVG CHECKMARKS & PROOF NOTES --- */
+.ui-check-icon {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    color: #cfa24e;
+    vertical-align: middle;
+}
+
+.cta-proof-strip {
+    margin-top: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.78rem;
+    color: #d4d4d4;
+}
+
+.proof-check-line {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.card-proof-note {
+    margin-top: 12px;
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    font-size: 0.76rem;
+    color: #cfcfcf;
+    line-height: 1.45;
+}
+
+.card-proof-note .ui-check-icon {
+    margin-top: 2px;
 }
 
 /* --- BUNDLE HERO CARD --- */
